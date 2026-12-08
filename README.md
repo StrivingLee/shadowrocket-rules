@@ -12,11 +12,11 @@ https://raw.githubusercontent.com/StrivingLee/shadowrocket-rules/main/personal-v
 
 ## Policy / 分流策略
 
-**EN.** 622 rules, including 345 DIRECT entries. Apple/iCloud and the specific Google .cn suffixes use PROXY; configured mainland domains and China IPs use DIRECT unless an earlier rule matches. Review the file before use; coverage depends on rule order and network conditions.
-**ZH.** 共 622 条规则，其中 345 条 DIRECT。Apple/iCloud 和指定的 Google .cn 后缀使用代理；配置中的国内域名及中国 IP 使用直连，较早匹配的规则优先。使用前请检查规则，实际覆盖取决于规则顺序与网络条件。
+**EN.** 649 rules, including 344 DIRECT entries. The 52 Google and Antigravity rules at the top use PROXY, as do the Apple/iCloud exceptions; configured mainland domains and China IPs use DIRECT unless an earlier rule matches. Review the file before use; coverage depends on rule order and network conditions.
+**ZH.** 共 649 条规则，其中 344 条 DIRECT。开头的 52 条 Google 与 Antigravity 规则及 Apple/iCloud 例外使用代理；配置中的国内域名及中国 IP 使用直连，较早匹配的规则优先。使用前请检查规则，实际覆盖取决于规则顺序与网络条件。
 
 ## Credits / 致谢
 
-**EN.** Thanks to @ai_fengshou on X for pointing out the Google .cn routing priority issue. This configuration adapts the three suffix exceptions ahead of the generic .cn DIRECT rule. [Original post](https://x.com/ai_fengshou/status/2126327317299712024) · [Rules reply](https://x.com/ai_fengshou/status/2126327321166852584)
+**EN.** The full Google and Antigravity rule list comes from @ai_fengshou on X. It retains the original rule types and order, uses Shadowrocket’s PROXY policy, and precedes the generic .cn and China IP DIRECT rules. [Original post](https://x.com/ai_fengshou/status/2126327317299712024) · [Rules reply](https://x.com/ai_fengshou/status/2126327321166852584)
 
-**ZH.** 感谢 X 上的 @ai_fengshou 提醒 Google .cn 域名的规则优先级问题。本配置将其中三条后缀例外放在通用 .cn 直连规则之前。 [原帖](https://x.com/ai_fengshou/status/2126327317299712024) · [规则回复](https://x.com/ai_fengshou/status/2126327321166852584)
+**ZH.** 完整的 Google 与 Antigravity 规则清单来自 X 上的 @ai_fengshou。本配置沿用原帖的规则类型和顺序，使用 Shadowrocket 的 PROXY 策略，并将整段放在通用 .cn 和中国 IP 直连规则之前。 [原帖](https://x.com/ai_fengshou/status/2126327317299712024) · [规则回复](https://x.com/ai_fengshou/status/2126327321166852584)
