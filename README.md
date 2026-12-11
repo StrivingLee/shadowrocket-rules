@@ -12,8 +12,8 @@ https://raw.githubusercontent.com/StrivingLee/shadowrocket-rules/main/personal-v
 
 ## Policy / 分流策略
 
-**EN.** The three exact Antigravity API rules use the `Antigravity-API` group, which selects the separately imported node named `美国USLA-A`. The group requires that node name in Shadowrocket. The remaining Google rules and the Apple and iCloud exceptions use `PROXY`. Configured mainland domains and China IPs use `DIRECT` when no earlier rule matches.
-**ZH.** 三条 Antigravity API 域名规则使用 `Antigravity-API` 策略组，选中单独导入的 `美国USLA-A` 节点。小火箭中的节点名称须与配置一致。其余 Google 规则以及 Apple 和 iCloud 的例外规则使用 `PROXY`。配置中的国内域名及中国 IP 在未命中更早规则时使用 `DIRECT`。
+**EN.** Gemini web (`gemini.google.com`), the Antigravity site (`antigravity.google`), `antigravity-unleash.goog`, and the three exact Antigravity API rules use the `Antigravity-API` group, which selects the separately imported node named `美国USLA-A`. The group requires that node name in Shadowrocket. The remaining Google rules and the Apple and iCloud exceptions use `PROXY`. Configured mainland domains and China IPs use `DIRECT` when no earlier rule matches.
+**ZH.** Gemini 网页（`gemini.google.com`）、Antigravity 网站（`antigravity.google`）、`antigravity-unleash.goog` 和三条 Antigravity API 域名规则使用 `Antigravity-API` 策略组，选中单独导入的 `美国USLA-A` 节点。小火箭中的节点名称须与配置一致。其余 Google 规则以及 Apple 和 iCloud 的例外规则使用 `PROXY`。配置中的国内域名及中国 IP 在未命中更早规则时使用 `DIRECT`。
 
 ## Credits / 致谢
 
